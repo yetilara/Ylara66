@@ -10,5 +10,5 @@ This repository documents experimental build notes, compatibility shims, and por
 -Third-Party Code & Trademarks: Upstream Linux kernel components, GPU drivers, Rust/UEFI toolchains, and operating system names belong to their respective owners and are subject to their respective licenses and terms. This project is not affiliated with or endorsed by upstream maintainers or hardware/0S vendors.
 
 Use at Your Own Risk: Applying any suggested configurations, automation scripts, or repository management workflows is done strictly at your own risk. Always test changes in a safe environment or separate branch before applying them to production repositories. The author(s) and contributors are not liable for any data loss, broken workflows, or other issues resulting from the use of this guide.
-> [!Thank You]
+> Thank You
 
