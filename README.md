@@ -1,7 +1,8 @@
 # Ylara66
 This repository documents experimental build notes, compatibility shims, and porting work around Stela* ('stela-boot', 'stela-linux', and 'stela-driver-gpu) targeting x86.54-unknown-unfi with features intel-port.
 
-## Disclaimer
+> [!WARNING]
+> ## Disclaimer
 -Experimental / Work-in-Progress: Compatibility shims, linker guards, and build
 
 allawlist adjustments are provided for research, build verification, and bare-metal UEFI experimentation. They may be incomplete, unstable, or non-functional on real hardware. -No Warranty: Provided "AS IS", without warranty of any kind, express or implied, including merchantability, fitness for a particular purpose, or non-infringement. Use at your own risk.
